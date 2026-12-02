@@ -1,5 +1,5 @@
 /* 網站資料 — 由 Threads (@yuqi._.0313) 與 GitHub (Yu-0312) 實際內容整理而來
-   Threads 同步於 2026-11-29T22:42:23.199Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
+   Threads 同步於 2026-12-02T13:52:50.760Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
 window.PROFILE = {
  "name": "Yu",
  "handle": "yuqi._.0313",
@@ -930,7 +930,7 @@ window.THREADS_POSTS = [
    "https://youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8"
   ],
   "video": false,
-  "likes": 64,
+  "likes": 63,
   "thread": [
    "Dd87NDGk-x9",
    "Dd87Nitk74W"
@@ -1437,7 +1437,7 @@ window.THREADS_POSTS = [
    "http://mathathonchallenge.com/"
   ],
   "video": true,
-  "likes": 82
+  "likes": 81
  },
  {
   "id": "Dc-5LEcE-O-",
