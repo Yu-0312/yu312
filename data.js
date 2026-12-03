@@ -1,5 +1,5 @@
 /* 網站資料 — 由 Threads (@yuqi._.0313) 與 GitHub (Yu-0312) 實際內容整理而來
-   Threads 同步於 2026-12-02T13:52:50.760Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
+   Threads 同步於 2026-12-03T18:07:51.471Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
 window.PROFILE = {
  "name": "Yu",
  "handle": "yuqi._.0313",
@@ -1624,7 +1624,7 @@ window.THREADS_POSTS = [
   ],
   "links": [],
   "video": false,
-  "likes": 335
+  "likes": 334
  },
  {
   "id": "DczlIRuk-Gi",
