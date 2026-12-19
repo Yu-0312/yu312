@@ -1,5 +1,5 @@
 /* 網站資料 — 由 Threads (@yuqi._.0313) 與 GitHub (Yu-0312) 實際內容整理而來
-   Threads 同步於 2026-12-15T12:40:10.727Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
+   Threads 同步於 2026-12-19T19:50:59.873Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
 window.PROFILE = {
  "name": "Yu",
  "handle": "yuqi._.0313",
@@ -298,6 +298,43 @@ window.PROJECT_ITEMS = [
  }
 ];
 window.THREADS_POSTS = [
+ {
+  "id": "DhHK8HTkzoi",
+  "url": "https://www.threads.com/@yuqi._.0313/post/DhHK8HTkzoi",
+  "time": "2026-12-19T01:40:58.000Z",
+  "tag": "",
+  "parts": [
+   "Windows 版 ChatGPT 桌面 App 也能用 Skydive 了。這次 Mac 也有一份年底試用額度！\n\nChatGPT 官方今天開始陸續開放 Plus 和 Business Standard 用戶，在 Windows 或 Mac 上每週最多可以免費試用 1 小時，到 1/2 截止。\n\n如果只有一小時，你會拿來試哪件平常在電腦上最花時間的事呢？\n\n官方：https://x.com/ChatGPT/status/2134029835479499198?a=l_B9HPD4LfFzxRqdJxo&s=20"
+  ],
+  "imgs": [
+   {
+    "src": "assets/threads/DhHK8HTkzoi-0.png",
+    "w": 1200,
+    "h": 630,
+    "alt": "ChatGPT (@ChatGPT) on X"
+   }
+  ],
+  "links": [
+   "https://x.com/ChatGPT/status/2134029835479499198?a=l_B9HPD4LfFzxRqdJxo&s=20"
+  ],
+  "video": false,
+  "likes": 1
+ },
+ {
+  "id": "DhHHSz6kyWf",
+  "url": "https://www.threads.com/@yuqi._.0313/post/DhHHSz6kyWf",
+  "time": "2026-12-19T01:09:07.000Z",
+  "tag": "",
+  "parts": [
+   "馴服AI失敗，一睡醒他就幫我發了這些文章，各位有興趣就將就看一下🙏\n如果各位還有在用muse可以順邊幫我用一下邀請碼，非常感謝！我想嘗試一下muse做影片跟自己的工作流有什麼不一樣。\nCode: UUC3JB\nhttps://muse.ai/join"
+  ],
+  "imgs": [],
+  "links": [
+   "https://muse.ai/join"
+  ],
+  "video": false,
+  "likes": 1
+ },
  {
   "id": "Df5zIe1E7A8",
   "url": "https://www.threads.com/@yuqi._.0313/post/Df5zIe1E7A8",
