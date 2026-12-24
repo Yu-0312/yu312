@@ -1,5 +1,5 @@
 /* 網站資料 — 由 Threads (@yuqi._.0313) 與 GitHub (Yu-0312) 實際內容整理而來
-   Threads 同步於 2026-12-19T19:50:59.873Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
+   Threads 同步於 2026-12-24T21:19:03.732Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
 window.PROFILE = {
  "name": "Yu",
  "handle": "yuqi._.0313",
@@ -298,6 +298,40 @@ window.PROJECT_ITEMS = [
  }
 ];
 window.THREADS_POSTS = [
+ {
+  "id": "DhT-KEIE59V",
+  "url": "https://www.threads.com/@yuqi._.0313/post/DhT-KEIE59V",
+  "time": "2026-12-24T00:59:25.000Z",
+  "tag": "",
+  "parts": [
+   "本來只是想整理普通心理學的期末考筆記，結果成功把整理筆記的程式做到 v0.8 了🥲\n\n前陣子在 GitHub 看到復旦 iCourse Subscriber，想說台灣的大學也可以有一個 Tronclass Subscriber，乾脆自己動手了。\n\n登入學校帳號後就可以勾選想訂閱的課程，設定每週哪幾天、幾點自動更新。\n\n老師上傳新的影片後，程式會自動尋找可用的影片來源，沒有字幕就用 Whisper 轉逐字稿，再跟老師的講義一起用 AI 整理成複習筆記，順便出練習題，只有上傳 PPT 也可以整理。還可以設定整理完直接寄到自己的 Email，超級方便！\n\n避免生成的不夠好，所以也把 AI 的安裝也整合進去了，按一下就能下載本機模型，不用自己申請 API Key，也不用訂閱 ChatGPT。\n\n目前 Mac 跟 Windows 都有支援，已經開源在 GitHub，期末撈撈可以拿去玩玩看，有遇到什麼問題再跟我說！\n\nhttps://github.com/Yu-0312/TronClass-Subscriber-TW",
+   "補一下怎麼用，課讀更新到 v0.9.2 了，學校有用 TronClass 的同學可以試試看！\n\n先裝好 Chrome，從下面的連結選 Mac 或 Windows 版下載，整包解壓縮。Mac 把「課讀.app」拖到「應用程式」，Windows 直接開資料夾裡的 Kedu.exe。\n\n接著把學校 TronClass「我的課程」那頁的網址貼進課讀，按「登入 TronClass」，在跳出來的 Chrome 登入。如果抓不到課程，先看一下有沒有複製到校務系統的登入頁。\n\n第一次建議先按「取消全選」，勾一門課試試看。像是想每週一、三、五複習，就在「複習時間」選每週，勾這三天，時間設 19:30。按「同意並開始整理」後第一輪就會直接跑，整理完點「複習筆記」就看得到。\n\nAI 模型會自動下載，不用申請 API Key。到時間電腦要開著，保持登入跟連網。跨校版還在測，第一次開啟可能會被系統擋下，下載跟圖文教學放這邊👇\nhttps://github.com/Yu-0312/TronClass-Subscriber-TW/blob/main/USAGE.md"
+  ],
+  "imgs": [
+   {
+    "src": "assets/threads/DhT-KEIE59V-0.png",
+    "w": 1200,
+    "h": 600,
+    "alt": "GitHub - Yu-0312/TronClass-Subscriber-TW: 課讀 · 輔大 TronClass 講義整理、Whisper 逐字稿與個人複習筆記"
+   },
+   {
+    "src": "assets/threads/DhULy7pHwdh-0.png",
+    "w": 1200,
+    "h": 600,
+    "alt": "TronClass-Subscriber-TW/USAGE.md at main · Yu-0312/TronClass-Subscriber-TW"
+   }
+  ],
+  "links": [
+   "https://github.com/Yu-0312/TronClass-Subscriber-TW",
+   "https://github.com/Yu-0312/TronClass-Subscriber-TW/blob/main/USAGE.md"
+  ],
+  "video": false,
+  "thread": [
+   "DhT-KEIE59V",
+   "DhULy7pHwdh"
+  ],
+  "likes": 22
+ },
  {
   "id": "DhHK8HTkzoi",
   "url": "https://www.threads.com/@yuqi._.0313/post/DhHK8HTkzoi",
