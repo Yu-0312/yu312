@@ -1,5 +1,5 @@
 /* 網站資料 — 由 Threads (@yuqi._.0313) 與 GitHub (Yu-0312) 實際內容整理而來
-   Threads 同步於 2026-12-24T21:19:03.732Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
+   Threads 同步於 2026-12-25T21:20:28.366Z（scripts/sync_threads.mjs，GitHub Actions 每天自動更新） */
 window.PROFILE = {
  "name": "Yu",
  "handle": "yuqi._.0313",
@@ -299,6 +299,56 @@ window.PROJECT_ITEMS = [
 ];
 window.THREADS_POSTS = [
  {
+  "id": "DhW85ropXVf",
+  "url": "https://www.threads.com/@yuqi._.0313/post/DhW85ropXVf",
+  "time": "2026-12-25T04:49:36.000Z",
+  "tag": "",
+  "parts": [
+   "誕願有你",
+   "參考雙人成行製作一個十幾小時的小遊戲，解鎖了幸福的聖誕節～\n祝各位聖誕節快樂！"
+  ],
+  "imgs": [
+   {
+    "src": "assets/threads/DhW85ropXVf-0.png",
+    "w": 320,
+    "h": 320,
+    "alt": ""
+   },
+   {
+    "src": "assets/threads/DhW9TpdH0dz-0.png",
+    "w": 320,
+    "h": 320,
+    "alt": ""
+   }
+  ],
+  "links": [],
+  "video": true,
+  "thread": [
+   "DhW85ropXVf",
+   "DhW9TpdH0dz"
+  ]
+ },
+ {
+  "id": "DhWekTtk_Lb",
+  "url": "https://www.threads.com/@yuqi._.0313/post/DhWekTtk_Lb",
+  "time": "2026-12-25T00:21:06.000Z",
+  "tag": "",
+  "parts": [
+   "個人認為設計 ip 形象對自媒體非常重要，一個好的 ip 能讓觀眾有足夠強的記憶點，底下是根據形象設計的一個趣味短片！"
+  ],
+  "imgs": [
+   {
+    "src": "assets/threads/DhWekTtk_Lb-0.jpg",
+    "w": 640,
+    "h": 1136,
+    "alt": ""
+   }
+  ],
+  "links": [],
+  "video": true,
+  "likes": 2
+ },
+ {
   "id": "DhT-KEIE59V",
   "url": "https://www.threads.com/@yuqi._.0313/post/DhT-KEIE59V",
   "time": "2026-12-24T00:59:25.000Z",
@@ -326,11 +376,11 @@ window.THREADS_POSTS = [
    "https://github.com/Yu-0312/TronClass-Subscriber-TW/blob/main/USAGE.md"
   ],
   "video": false,
+  "likes": 22,
   "thread": [
    "DhT-KEIE59V",
    "DhULy7pHwdh"
-  ],
-  "likes": 22
+  ]
  },
  {
   "id": "DhHK8HTkzoi",
